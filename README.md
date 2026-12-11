@@ -8,12 +8,12 @@ A dashboard template with sign in, sign up and a private area, built from shadcn
 
 ## Features
 
-- [Vite](https://vite.dev), React 19 with React Compiler and TypeScript
+- [Vite](https://vite.dev), React 19 with React Compiler and TypeScript 7
 - [shadcn/ui](https://ui.shadcn.com) blocks: `dashboard-01`, `sidebar-08`, `login-01`, `signup-01`
 - [React Router](https://reactrouter.com) in data mode, with private routes and lazy loaded pages
 - [React Hook Form](https://react-hook-form.com) with [Zod](https://zod.dev)
 - Light and dark theme (press `d` to toggle)
-- ESLint, Prettier, Husky, lint-staged, commitlint and GitHub Actions
+- Oxlint, Prettier, Husky, lint-staged, commitlint and GitHub Actions
 
 ## Getting started
 
@@ -24,7 +24,7 @@ pnpm install
 pnpm dev
 ```
 
-Requires Node.js 22.22.1 or later and [pnpm](https://pnpm.io). Any valid email and password sign you in.
+Requires Node.js 24 or later and [pnpm](https://pnpm.io). Any valid email and password sign you in.
 
 ## Scripts
 
@@ -33,7 +33,7 @@ Requires Node.js 22.22.1 or later and [pnpm](https://pnpm.io). Any valid email a
 | `pnpm dev`          | Start the development server        |
 | `pnpm build`        | Type check and build for production |
 | `pnpm preview`      | Serve the production build          |
-| `pnpm lint`         | Run ESLint                          |
+| `pnpm lint`         | Run Oxlint                          |
 | `pnpm format`       | Format with Prettier                |
 | `pnpm format:check` | Check formatting                    |
 | `pnpm typecheck`    | Run TypeScript                      |
@@ -43,7 +43,7 @@ Requires Node.js 22.22.1 or later and [pnpm](https://pnpm.io). Any valid email a
 
 | Hook         | Runs                                                                     |
 | ------------ | ------------------------------------------------------------------------ |
-| `pre-commit` | ESLint and Prettier on staged files                                      |
+| `pre-commit` | Oxlint and Prettier on staged files                                      |
 | `commit-msg` | commitlint ([Conventional Commits](https://www.conventionalcommits.org)) |
 | `pre-push`   | Type check and tests                                                     |
 
